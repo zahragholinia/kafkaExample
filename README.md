@@ -33,7 +33,7 @@ This project shows how a Spring Boot application can produce and consume message
              └─────────────┘       └─────────────┘
 ```
 
-## What This Project Demonstrates
+## What This Project Demonstrates:
 
 * Kafka Producer and Consumer
 * Spring Kafka integration
